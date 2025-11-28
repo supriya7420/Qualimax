@@ -1,0 +1,16 @@
+HTTrack3.49-2+htsswf+htsjava launched on Tue, 30 Sep 2025 15:17:04 at https://bracketweb.com/eolexi-php/index-3.php +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://bracketweb.com/eolexi-php/index-3.php -O1 "C:\My Web Sites\Qualimax" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+15:20:08	Error: 	"Not Found" (404) at link https://bracketweb.com/eolexi-php/index.html (from https://bracketweb.com/eolexi-php/index-3.php)
+15:20:15	Error: 	"Not Found" (404) at link https://bracketweb.com/eolexi-php/testimonials-one.php (from https://bracketweb.com/eolexi-php/index.php)
+15:20:15	Error: 	"Not Found" (404) at link https://bracketweb.com/eolexi-php/testimonials-two.php (from https://bracketweb.com/eolexi-php/index-2.php)
+15:20:17	Error: 	"Not Found" (404) at link https://bracketweb.com/eolexi-php/product-details.html (from https://bracketweb.com/eolexi-php/product-details.php)
+15:20:17	Error: 	"Not Found" (404) at link https://bracketweb.com/eolexi-php/cart.html (from https://bracketweb.com/eolexi-php/product-details.php)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 13 seconds : 367 links scanned, 361 files written (19715730 bytes overall) [11656673 bytes received at 60397 bytes/sec], 10662201 bytes transferred using HTTP compression in 126 files, ratio 23%, 16.6 requests per connection
+(5 errors, 0 warnings, 0 messages)
